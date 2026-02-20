@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<users xmlns:firstNS="www.com" xmlns:secondNS="www.com">
+
+    <firstNS:individual>
+
+        <name spec="1">Jagdesh</name>
+        <id>12098</id>
+        <gender id="1">Female</gender>
+
+    </firstNS:individual>
+
+    <secondNS:individual>
+
+        <name spec="2">Ryan</name>
+        <id>75656</id>
+        <gender id="2">Prefer Not To Say</gender>
+
+    </secondNS:individual>
+
+</users>
